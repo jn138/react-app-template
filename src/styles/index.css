@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "./typography.css";
+
+@theme {
+  --color-background: #2d2c2a;
+  --color-text: #fafbfc;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-background);
+    color: var(--color-text);
+
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  div::-webkit-scrollbar {
+    display: none;
+  }
+}
